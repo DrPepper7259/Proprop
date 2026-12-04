@@ -6740,7 +6740,7 @@ GAME_ID,PLAYER_NAME,TEAM_ABBREVIATION,TEAM_NAME,OPP,GAME_DATE,MIN,PTS,REB,AST,FG
 401910069,Dominick Barlow,PHI,Philadelphia 76ers,MEM,2026-12-01,30.0,16.0,9.0,1.0,0.0,0.0,8.0,12.0,0.0,4.0,2.0,2.0,1.0
 401910069,Joel Embiid,PHI,Philadelphia 76ers,MEM,2026-12-01,35.0,14.0,11.0,9.0,0.0,2.0,4.0,13.0,7.0,2.0,3.0,0.0,3.0
 401910069,Tyrese Maxey,PHI,Philadelphia 76ers,MEM,2026-12-01,38.0,29.0,2.0,4.0,2.0,9.0,10.0,22.0,7.0,1.0,1.0,2.0,0.0
-401910069,VJ Edgecombe,PHI,Philadelphia 76ers,MEM,2026-12-01,34.0,11.0,6.0,6.0,1.0,5.0,4.0,12.0,2.0,2.0,1.0,2.0,1.0
+401910069,VJ Edgecombe,PHI,Philadelphia 76ers,MEM,2026-12-01,34.0,11.0,6.0,6.0,1.0,5.0,4.0,12.0,2.0,2.0,1.0,1.0,1.0
 401910069,Jabari Walker,PHI,Philadelphia 76ers,MEM,2026-12-01,10.0,5.0,3.0,0.0,0.0,1.0,2.0,5.0,3.0,1.0,0.0,0.0,0.0
 401910069,Adem Bona,PHI,Philadelphia 76ers,MEM,2026-12-01,10.0,0.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
 401910069,Kentavious Caldwell-Pope,PHI,Philadelphia 76ers,MEM,2026-12-01,21.0,8.0,4.0,0.0,1.0,3.0,3.0,8.0,2.0,1.0,1.0,1.0,1.0
@@ -6749,7 +6749,7 @@ GAME_ID,PLAYER_NAME,TEAM_ABBREVIATION,TEAM_NAME,OPP,GAME_DATE,MIN,PTS,REB,AST,FG
 401910070,Onyeka Okongwu,ATL,Atlanta Hawks,MIA,2026-12-01,34.0,15.0,10.0,2.0,1.0,6.0,6.0,12.0,2.0,1.0,1.0,2.0,2.0
 401910070,Jalen Johnson,ATL,Atlanta Hawks,MIA,2026-12-01,37.0,29.0,9.0,7.0,2.0,4.0,11.0,19.0,7.0,1.0,3.0,0.0,0.0
 401910070,Nickeil Alexander-Walker,ATL,Atlanta Hawks,MIA,2026-12-01,31.0,17.0,2.0,3.0,2.0,9.0,5.0,15.0,5.0,0.0,0.0,0.0,0.0
-401910070,Dyson Daniels,ATL,Atlanta Hawks,MIA,2026-12-01,35.0,0.0,10.0,5.0,0.0,1.0,0.0,1.0,0.0,3.0,1.0,2.0,1.0
+401910070,Dyson Daniels,ATL,Atlanta Hawks,MIA,2026-12-01,35.0,0.0,9.0,5.0,0.0,1.0,0.0,1.0,0.0,2.0,1.0,2.0,1.0
 401910070,Kingston Flemings,ATL,Atlanta Hawks,MIA,2026-12-01,21.0,2.0,4.0,3.0,0.0,2.0,1.0,7.0,0.0,2.0,2.0,0.0,0.0
 401910070,Corey Kispert,ATL,Atlanta Hawks,MIA,2026-12-01,14.0,3.0,0.0,1.0,1.0,7.0,1.0,7.0,0.0,0.0,3.0,0.0,0.0
 401910070,Zuby Ejiofor,ATL,Atlanta Hawks,MIA,2026-12-01,14.0,6.0,5.0,1.0,0.0,1.0,2.0,4.0,2.0,2.0,1.0,1.0,0.0
@@ -6836,7 +6836,7 @@ GAME_ID,PLAYER_NAME,TEAM_ABBREVIATION,TEAM_NAME,OPP,GAME_DATE,MIN,PTS,REB,AST,FG
 401910075,Cam Thomas,UTAH,Utah Jazz,GS,2026-12-01,16.0,5.0,1.0,2.0,1.0,3.0,2.0,7.0,0.0,0.0,1.0,1.0,0.0
 401910075,Draymond Green,GS,Golden State Warriors,UTAH,2026-12-01,24.0,7.0,0.0,1.0,1.0,4.0,1.0,4.0,4.0,0.0,1.0,4.0,1.0
 401910075,Yaxel Lendeborg,GS,Golden State Warriors,UTAH,2026-12-01,34.0,22.0,8.0,3.0,4.0,9.0,7.0,15.0,7.0,5.0,6.0,2.0,0.0
-401910075,Charles Bassey,GS,Golden State Warriors,UTAH,2026-12-01,22.0,7.0,6.0,3.0,0.0,0.0,3.0,5.0,2.0,0.0,1.0,1.0,0.0
+401910075,Charles Bassey,GS,Golden State Warriors,UTAH,2026-12-01,22.0,7.0,6.0,3.0,0.0,0.0,3.0,5.0,2.0,0.0,1.0,2.0,0.0
 401910075,De'Anthony Melton,GS,Golden State Warriors,UTAH,2026-12-01,24.0,13.0,1.0,3.0,1.0,5.0,4.0,9.0,5.0,1.0,2.0,2.0,1.0
 401910075,Brandin Podziemski,GS,Golden State Warriors,UTAH,2026-12-01,36.0,21.0,3.0,5.0,3.0,8.0,7.0,14.0,5.0,0.0,2.0,2.0,0.0
 401910075,Georges Niang,GS,Golden State Warriors,UTAH,2026-12-01,14.0,5.0,0.0,0.0,1.0,6.0,2.0,7.0,0.0,0.0,0.0,1.0,0.0
@@ -7093,3 +7093,68 @@ GAME_ID,PLAYER_NAME,TEAM_ABBREVIATION,TEAM_NAME,OPP,GAME_DATE,MIN,PTS,REB,AST,FG
 401910084,Kris Dunn,LAC,LA Clippers,MIN,2026-12-02,28.0,5.0,2.0,4.0,0.0,1.0,2.0,4.0,2.0,0.0,3.0,2.0,0.0
 401910084,Gradey Dick,LAC,LA Clippers,MIN,2026-12-02,11.0,2.0,2.0,1.0,0.0,0.0,1.0,3.0,0.0,1.0,1.0,1.0,0.0
 401910084,Keaton Wagler,LAC,LA Clippers,MIN,2026-12-02,29.0,29.0,3.0,4.0,4.0,7.0,8.0,17.0,9.0,1.0,2.0,0.0,0.0
+401910086,Anthony Davis,WSH,Washington Wizards,MIA,2026-12-03,37.0,19.0,14.0,4.0,0.0,1.0,8.0,18.0,4.0,1.0,2.0,1.0,3.0
+401910086,AJ Dybantsa,WSH,Washington Wizards,MIA,2026-12-03,35.0,25.0,14.0,3.0,1.0,3.0,12.0,20.0,0.0,4.0,3.0,1.0,0.0
+401910086,Kyshawn George,WSH,Washington Wizards,MIA,2026-12-03,30.0,28.0,6.0,7.0,5.0,10.0,11.0,20.0,1.0,0.0,4.0,0.0,0.0
+401910086,Alex Sarr,WSH,Washington Wizards,MIA,2026-12-03,29.0,4.0,6.0,2.0,1.0,1.0,1.0,3.0,2.0,1.0,0.0,1.0,0.0
+401910086,Trae Young,WSH,Washington Wizards,MIA,2026-12-03,30.0,12.0,2.0,10.0,3.0,6.0,4.0,9.0,1.0,0.0,1.0,0.0,0.0
+401910086,Khris Middleton,WSH,Washington Wizards,MIA,2026-12-03,3.0,0.0,1.0,1.0,0.0,2.0,0.0,2.0,0.0,0.0,1.0,0.0,0.0
+401910086,Deandre Ayton,WSH,Washington Wizards,MIA,2026-12-03,10.0,4.0,2.0,0.0,0.0,0.0,2.0,3.0,2.0,0.0,0.0,0.0,0.0
+401910086,Tre Mann,WSH,Washington Wizards,MIA,2026-12-03,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401910086,Bilal Coulibaly,WSH,Washington Wizards,MIA,2026-12-03,19.0,0.0,1.0,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+401910086,Will Riley,WSH,Washington Wizards,MIA,2026-12-03,21.0,7.0,2.0,2.0,1.0,4.0,2.0,6.0,2.0,1.0,1.0,0.0,0.0
+401910086,Tre Johnson,WSH,Washington Wizards,MIA,2026-12-03,24.0,22.0,1.0,1.0,6.0,13.0,8.0,16.0,0.0,0.0,1.0,1.0,0.0
+401910086,Giannis Antetokounmpo,MIA,Miami Heat,WSH,2026-12-03,34.0,29.0,13.0,3.0,1.0,1.0,13.0,20.0,6.0,2.0,4.0,0.0,2.0
+401910086,Bam Adebayo,MIA,Miami Heat,WSH,2026-12-03,35.0,23.0,13.0,9.0,2.0,5.0,8.0,17.0,12.0,2.0,0.0,1.0,0.0
+401910086,Klay Thompson,MIA,Miami Heat,WSH,2026-12-03,29.0,18.0,4.0,1.0,3.0,11.0,5.0,13.0,7.0,0.0,1.0,0.0,0.0
+401910086,Davion Mitchell,MIA,Miami Heat,WSH,2026-12-03,37.0,16.0,2.0,12.0,2.0,3.0,7.0,9.0,1.0,0.0,2.0,2.0,1.0
+401910086,Pelle Larsson,MIA,Miami Heat,WSH,2026-12-03,17.0,0.0,1.0,2.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0
+401910086,Andrew Wiggins,MIA,Miami Heat,WSH,2026-12-03,18.0,8.0,1.0,0.0,1.0,4.0,2.0,7.0,4.0,0.0,0.0,1.0,2.0
+401910086,Bobby Portis,MIA,Miami Heat,WSH,2026-12-03,14.0,8.0,8.0,1.0,2.0,5.0,3.0,8.0,0.0,2.0,1.0,1.0,0.0
+401910086,Myron Gardner,MIA,Miami Heat,WSH,2026-12-03,15.0,10.0,0.0,0.0,2.0,4.0,4.0,6.0,0.0,0.0,0.0,1.0,0.0
+401910086,Nikola Jovic,MIA,Miami Heat,WSH,2026-12-03,13.0,0.0,1.0,3.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0,1.0
+401910086,Ryan Conwell,MIA,Miami Heat,WSH,2026-12-03,27.0,13.0,2.0,3.0,3.0,3.0,3.0,5.0,5.0,0.0,1.0,1.0,1.0
+401910087,Jarrett Allen,CLE,Cleveland Cavaliers,CHI,2026-12-03,32.0,22.0,12.0,1.0,0.0,0.0,7.0,9.0,12.0,4.0,0.0,0.0,2.0
+401910087,James Harden,CLE,Cleveland Cavaliers,CHI,2026-12-03,32.0,19.0,5.0,9.0,4.0,7.0,5.0,10.0,7.0,0.0,5.0,1.0,0.0
+401910087,Donovan Mitchell,CLE,Cleveland Cavaliers,CHI,2026-12-03,36.0,22.0,6.0,4.0,2.0,6.0,9.0,21.0,2.0,1.0,2.0,3.0,1.0
+401910087,Peyton Watson,CLE,Cleveland Cavaliers,CHI,2026-12-03,28.0,18.0,4.0,2.0,1.0,6.0,7.0,15.0,3.0,1.0,0.0,1.0,2.0
+401910087,Jaylon Tyson,CLE,Cleveland Cavaliers,CHI,2026-12-03,28.0,4.0,5.0,3.0,0.0,5.0,1.0,10.0,2.0,2.0,0.0,0.0,1.0
+401910087,Thomas Bryant,CLE,Cleveland Cavaliers,CHI,2026-12-03,16.0,7.0,6.0,0.0,1.0,4.0,2.0,6.0,2.0,2.0,0.0,0.0,1.0
+401910087,Khalifa Diop,CLE,Cleveland Cavaliers,CHI,2026-12-03,3.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0
+401910087,Sam Merrill,CLE,Cleveland Cavaliers,CHI,2026-12-03,23.0,14.0,3.0,2.0,2.0,4.0,5.0,9.0,2.0,2.0,1.0,4.0,0.0
+401910087,Craig Porter Jr.,CLE,Cleveland Cavaliers,CHI,2026-12-03,3.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401910087,Zack Austin,CLE,Cleveland Cavaliers,CHI,2026-12-03,3.0,3.0,0.0,0.0,1.0,2.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0
+401910087,Tyrese Proctor,CLE,Cleveland Cavaliers,CHI,2026-12-03,21.0,2.0,1.0,2.0,0.0,1.0,1.0,5.0,0.0,0.0,2.0,0.0,0.0
+401910087,Meleek Thomas,CLE,Cleveland Cavaliers,CHI,2026-12-03,16.0,5.0,2.0,0.0,1.0,2.0,2.0,6.0,0.0,1.0,1.0,1.0,1.0
+401910087,Jalen Smith,CHI,Chicago Bulls,CLE,2026-12-03,26.0,13.0,10.0,4.0,2.0,5.0,5.0,9.0,2.0,5.0,4.0,1.0,1.0
+401910087,Isaac Okoro,CHI,Chicago Bulls,CLE,2026-12-03,18.0,5.0,0.0,3.0,1.0,3.0,2.0,5.0,0.0,0.0,1.0,1.0,0.0
+401910087,Matas Buzelis,CHI,Chicago Bulls,CLE,2026-12-03,30.0,16.0,4.0,3.0,1.0,5.0,4.0,15.0,7.0,1.0,1.0,0.0,2.0
+401910087,Buddy Hield,CHI,Chicago Bulls,CLE,2026-12-03,30.0,17.0,8.0,1.0,5.0,6.0,5.0,7.0,3.0,2.0,2.0,1.0,0.0
+401910087,Josh Giddey,CHI,Chicago Bulls,CLE,2026-12-03,26.0,12.0,7.0,5.0,2.0,5.0,5.0,10.0,0.0,1.0,4.0,0.0,2.0
+401910087,Zach Collins,CHI,Chicago Bulls,CLE,2026-12-03,3.0,5.0,1.0,1.0,1.0,1.0,1.0,2.0,2.0,1.0,0.0,0.0,0.0
+401910087,Patrick Williams,CHI,Chicago Bulls,CLE,2026-12-03,14.0,6.0,1.0,0.0,2.0,3.0,2.0,4.0,0.0,1.0,3.0,1.0,0.0
+401910087,Leonard Miller,CHI,Chicago Bulls,CLE,2026-12-03,9.0,4.0,4.0,2.0,1.0,2.0,1.0,4.0,2.0,1.0,0.0,0.0,0.0
+401910087,Noa Essengue,CHI,Chicago Bulls,CLE,2026-12-03,25.0,9.0,4.0,0.0,1.0,4.0,4.0,8.0,0.0,0.0,2.0,2.0,1.0
+401910087,Nic Claxton,CHI,Chicago Bulls,CLE,2026-12-03,17.0,4.0,5.0,0.0,0.0,0.0,0.0,4.0,6.0,1.0,2.0,0.0,0.0
+401910087,Tre Jones,CHI,Chicago Bulls,CLE,2026-12-03,19.0,13.0,4.0,1.0,0.0,4.0,5.0,11.0,4.0,1.0,0.0,1.0,0.0
+401910087,Jordan Hawkins,CHI,Chicago Bulls,CLE,2026-12-03,21.0,0.0,1.0,2.0,0.0,5.0,0.0,6.0,0.0,1.0,1.0,0.0,0.0
+401910087,Dailyn Swain,CHI,Chicago Bulls,CLE,2026-12-03,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401910089,Brice Sensabaugh,UTAH,Utah Jazz,POR,2026-12-03,28.0,12.0,0.0,3.0,2.0,4.0,4.0,10.0,2.0,0.0,1.0,3.0,1.0
+401910089,Jusuf Nurkic,UTAH,Utah Jazz,POR,2026-12-03,22.0,5.0,4.0,2.0,0.0,2.0,1.0,5.0,5.0,0.0,3.0,1.0,0.0
+401910089,Keyonte George,UTAH,Utah Jazz,POR,2026-12-03,40.0,19.0,3.0,3.0,1.0,4.0,5.0,13.0,8.0,0.0,3.0,0.0,0.0
+401910089,Ace Bailey,UTAH,Utah Jazz,POR,2026-12-03,38.0,13.0,8.0,4.0,1.0,4.0,5.0,12.0,2.0,2.0,2.0,3.0,1.0
+401910089,Darryn Peterson,UTAH,Utah Jazz,POR,2026-12-03,37.0,22.0,2.0,3.0,1.0,6.0,7.0,16.0,9.0,0.0,2.0,1.0,6.0
+401910089,Kyle Filipowski,UTAH,Utah Jazz,POR,2026-12-03,13.0,0.0,4.0,0.0,0.0,1.0,0.0,2.0,0.0,0.0,2.0,1.0,0.0
+401910089,Jaxson Hayes,UTAH,Utah Jazz,POR,2026-12-03,25.0,16.0,10.0,3.0,0.0,0.0,5.0,5.0,8.0,3.0,0.0,2.0,1.0
+401910089,Josh Okogie,UTAH,Utah Jazz,POR,2026-12-03,17.0,5.0,3.0,1.0,1.0,5.0,2.0,7.0,0.0,2.0,2.0,2.0,0.0
+401910089,Cam Thomas,UTAH,Utah Jazz,POR,2026-12-03,19.0,17.0,0.0,2.0,2.0,3.0,6.0,11.0,3.0,0.0,1.0,1.0,0.0
+401910089,Toumani Camara,POR,Portland Trail Blazers,UTAH,2026-12-03,34.0,18.0,8.0,1.0,4.0,7.0,7.0,12.0,0.0,3.0,3.0,4.0,1.0
+401910089,Deni Avdija,POR,Portland Trail Blazers,UTAH,2026-12-03,33.0,27.0,8.0,10.0,3.0,6.0,6.0,11.0,14.0,1.0,5.0,0.0,1.0
+401910089,Donovan Clingan,POR,Portland Trail Blazers,UTAH,2026-12-03,31.0,13.0,14.0,1.0,0.0,3.0,6.0,11.0,2.0,9.0,2.0,0.0,2.0
+401910089,Ja Morant,POR,Portland Trail Blazers,UTAH,2026-12-03,26.0,14.0,1.0,4.0,2.0,6.0,6.0,16.0,0.0,0.0,2.0,0.0,0.0
+401910089,Sidy Cissoko,POR,Portland Trail Blazers,UTAH,2026-12-03,28.0,2.0,4.0,2.0,0.0,4.0,0.0,5.0,2.0,1.0,0.0,1.0,0.0
+401910089,Micah Potter,POR,Portland Trail Blazers,UTAH,2026-12-03,16.0,3.0,5.0,3.0,0.0,1.0,1.0,5.0,1.0,2.0,1.0,0.0,1.0
+401910089,Jrue Holiday,POR,Portland Trail Blazers,UTAH,2026-12-03,27.0,12.0,5.0,3.0,2.0,5.0,4.0,12.0,2.0,2.0,4.0,0.0,0.0
+401910089,Scoot Henderson,POR,Portland Trail Blazers,UTAH,2026-12-03,33.0,26.0,3.0,2.0,4.0,7.0,9.0,15.0,4.0,0.0,3.0,1.0,0.0
+401910089,Jayson Kent,POR,Portland Trail Blazers,UTAH,2026-12-03,6.0,3.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0
+401910089,Chris Youngblood,POR,Portland Trail Blazers,UTAH,2026-12-03,8.0,0.0,2.0,0.0,0.0,2.0,0.0,2.0,0.0,1.0,1.0,0.0,0.0
