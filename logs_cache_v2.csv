@@ -7158,3 +7158,41 @@ GAME_ID,PLAYER_NAME,TEAM_ABBREVIATION,TEAM_NAME,OPP,GAME_DATE,MIN,PTS,REB,AST,FG
 401910089,Scoot Henderson,POR,Portland Trail Blazers,UTAH,2026-12-03,33.0,26.0,3.0,2.0,4.0,7.0,9.0,15.0,4.0,0.0,3.0,1.0,0.0
 401910089,Jayson Kent,POR,Portland Trail Blazers,UTAH,2026-12-03,6.0,3.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0
 401910089,Chris Youngblood,POR,Portland Trail Blazers,UTAH,2026-12-03,8.0,0.0,2.0,0.0,0.0,2.0,0.0,2.0,0.0,1.0,1.0,0.0,0.0
+401909450,LeBron James,PHI,Philadelphia 76ers,ATL,2026-12-04,36.0,28.0,4.0,4.0,5.0,7.0,10.0,16.0,3.0,0.0,1.0,1.0,0.0
+401909450,Dominick Barlow,PHI,Philadelphia 76ers,ATL,2026-12-04,25.0,8.0,5.0,0.0,0.0,0.0,4.0,6.0,0.0,3.0,0.0,0.0,2.0
+401909450,Joel Embiid,PHI,Philadelphia 76ers,ATL,2026-12-04,35.0,24.0,7.0,9.0,2.0,4.0,7.0,14.0,10.0,1.0,4.0,3.0,2.0
+401909450,Tyrese Maxey,PHI,Philadelphia 76ers,ATL,2026-12-04,40.0,15.0,4.0,4.0,0.0,6.0,5.0,21.0,5.0,1.0,0.0,3.0,0.0
+401909450,VJ Edgecombe,PHI,Philadelphia 76ers,ATL,2026-12-04,36.0,15.0,6.0,6.0,2.0,7.0,6.0,16.0,2.0,2.0,0.0,1.0,0.0
+401909450,Jabari Walker,PHI,Philadelphia 76ers,ATL,2026-12-04,12.0,4.0,4.0,0.0,0.0,1.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0
+401909450,Adem Bona,PHI,Philadelphia 76ers,ATL,2026-12-04,13.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0
+401909450,Kentavious Caldwell-Pope,PHI,Philadelphia 76ers,ATL,2026-12-04,24.0,4.0,0.0,0.0,1.0,4.0,1.0,7.0,1.0,0.0,3.0,1.0,0.0
+401909450,Anfernee Simons,PHI,Philadelphia 76ers,ATL,2026-12-04,20.0,0.0,0.0,2.0,0.0,4.0,0.0,4.0,0.0,0.0,0.0,1.0,0.0
+401909450,Onyeka Okongwu,ATL,Atlanta Hawks,PHI,2026-12-04,28.0,10.0,4.0,2.0,0.0,4.0,4.0,10.0,2.0,0.0,2.0,0.0,2.0
+401909450,Jalen Johnson,ATL,Atlanta Hawks,PHI,2026-12-04,34.0,23.0,9.0,6.0,0.0,2.0,8.0,13.0,8.0,1.0,3.0,0.0,0.0
+401909450,Nickeil Alexander-Walker,ATL,Atlanta Hawks,PHI,2026-12-04,31.0,21.0,3.0,2.0,3.0,6.0,7.0,11.0,4.0,2.0,2.0,0.0,1.0
+401909450,Dyson Daniels,ATL,Atlanta Hawks,PHI,2026-12-04,38.0,17.0,10.0,3.0,1.0,3.0,8.0,10.0,0.0,2.0,3.0,0.0,0.0
+401909450,Kingston Flemings,ATL,Atlanta Hawks,PHI,2026-12-04,31.0,4.0,6.0,9.0,0.0,1.0,2.0,7.0,0.0,0.0,2.0,1.0,1.0
+401909450,Corey Kispert,ATL,Atlanta Hawks,PHI,2026-12-04,19.0,7.0,6.0,1.0,1.0,5.0,3.0,8.0,0.0,1.0,0.0,0.0,1.0
+401909450,Zuby Ejiofor,ATL,Atlanta Hawks,PHI,2026-12-04,20.0,2.0,4.0,3.0,0.0,1.0,1.0,4.0,1.0,3.0,0.0,0.0,0.0
+401909450,Jock Landale,ATL,Atlanta Hawks,PHI,2026-12-04,4.0,2.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0
+401909450,Luguentz Dort,ATL,Atlanta Hawks,PHI,2026-12-04,4.0,3.0,0.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0
+401909450,Aaron Wiggins,ATL,Atlanta Hawks,PHI,2026-12-04,31.0,18.0,7.0,3.0,2.0,6.0,7.0,16.0,4.0,1.0,2.0,1.0,1.0
+401909451,Victor Wembanyama,SA,San Antonio Spurs,DAL,2026-12-04,36.0,40.0,6.0,2.0,3.0,7.0,13.0,21.0,13.0,0.0,2.0,1.0,2.0
+401909451,De'Aaron Fox,SA,San Antonio Spurs,DAL,2026-12-04,34.0,19.0,10.0,13.0,1.0,4.0,6.0,11.0,8.0,1.0,0.0,0.0,0.0
+401909451,Devin Vassell,SA,San Antonio Spurs,DAL,2026-12-04,32.0,7.0,2.0,2.0,1.0,7.0,3.0,9.0,0.0,0.0,0.0,1.0,0.0
+401909451,Stephon Castle,SA,San Antonio Spurs,DAL,2026-12-04,34.0,14.0,9.0,4.0,3.0,4.0,4.0,10.0,6.0,2.0,2.0,2.0,1.0
+401909451,Dylan Harper,SA,San Antonio Spurs,DAL,2026-12-04,36.0,31.0,3.0,4.0,2.0,6.0,13.0,22.0,3.0,1.0,2.0,0.0,0.0
+401909451,Keldon Johnson,SA,San Antonio Spurs,DAL,2026-12-04,21.0,8.0,5.0,1.0,0.0,0.0,4.0,5.0,0.0,1.0,0.0,0.0,1.0
+401909451,Julian Champagnie,SA,San Antonio Spurs,DAL,2026-12-04,21.0,6.0,2.0,2.0,2.0,5.0,2.0,5.0,0.0,0.0,1.0,3.0,3.0
+401909451,Carter Bryant,SA,San Antonio Spurs,DAL,2026-12-04,14.0,0.0,0.0,0.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,1.0,0.0
+401909451,Luke Kornet,SA,San Antonio Spurs,DAL,2026-12-04,12.0,4.0,2.0,0.0,0.0,0.0,2.0,3.0,0.0,2.0,0.0,0.0,0.0
+401909451,Daniel Gafford,DAL,Dallas Mavericks,SA,2026-12-04,33.0,32.0,11.0,5.0,3.0,3.0,12.0,17.0,8.0,6.0,1.0,3.0,1.0
+401909451,P.J. Washington,DAL,Dallas Mavericks,SA,2026-12-04,39.0,18.0,8.0,2.0,4.0,9.0,7.0,12.0,0.0,2.0,2.0,0.0,0.0
+401909451,Cooper Flagg,DAL,Dallas Mavericks,SA,2026-12-04,41.0,38.0,7.0,8.0,2.0,7.0,13.0,25.0,10.0,1.0,4.0,0.0,1.0
+401909451,Zaccharie Risacher,DAL,Dallas Mavericks,SA,2026-12-04,23.0,6.0,4.0,2.0,0.0,3.0,2.0,5.0,2.0,2.0,2.0,1.0,0.0
+401909451,Kyrie Irving,DAL,Dallas Mavericks,SA,2026-12-04,30.0,16.0,4.0,8.0,2.0,10.0,6.0,19.0,2.0,0.0,0.0,0.0,0.0
+401909451,Naji Marshall,DAL,Dallas Mavericks,SA,2026-12-04,5.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+401909451,Santi Aldama,DAL,Dallas Mavericks,SA,2026-12-04,32.0,5.0,11.0,3.0,1.0,1.0,2.0,4.0,0.0,3.0,0.0,0.0,0.0
+401909451,Morez Johnson Jr.,DAL,Dallas Mavericks,SA,2026-12-04,14.0,4.0,2.0,1.0,0.0,1.0,2.0,6.0,0.0,1.0,0.0,0.0,0.0
+401909451,Max Christie,DAL,Dallas Mavericks,SA,2026-12-04,17.0,3.0,2.0,0.0,1.0,7.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0
+401909451,Walter Clayton Jr.,DAL,Dallas Mavericks,SA,2026-12-04,5.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
