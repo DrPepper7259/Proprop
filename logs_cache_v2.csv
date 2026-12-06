@@ -7196,3 +7196,52 @@ GAME_ID,PLAYER_NAME,TEAM_ABBREVIATION,TEAM_NAME,OPP,GAME_DATE,MIN,PTS,REB,AST,FG
 401909451,Morez Johnson Jr.,DAL,Dallas Mavericks,SA,2026-12-04,14.0,4.0,2.0,1.0,0.0,1.0,2.0,6.0,0.0,1.0,0.0,0.0,0.0
 401909451,Max Christie,DAL,Dallas Mavericks,SA,2026-12-04,17.0,3.0,2.0,0.0,1.0,7.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0
 401909451,Walter Clayton Jr.,DAL,Dallas Mavericks,SA,2026-12-04,5.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+401909452,Paul George,BOS,Boston Celtics,DET,2026-12-05,34.0,16.0,10.0,3.0,0.0,5.0,5.0,12.0,7.0,1.0,3.0,0.0,0.0
+401909452,Jayson Tatum,BOS,Boston Celtics,DET,2026-12-05,37.0,27.0,6.0,6.0,4.0,6.0,10.0,20.0,4.0,2.0,3.0,0.0,3.0
+401909452,Neemias Queta,BOS,Boston Celtics,DET,2026-12-05,19.0,10.0,6.0,2.0,1.0,1.0,4.0,7.0,1.0,1.0,3.0,1.0,0.0
+401909452,Derrick White,BOS,Boston Celtics,DET,2026-12-05,34.0,12.0,6.0,8.0,2.0,2.0,4.0,6.0,2.0,2.0,0.0,2.0,1.0
+401909452,Jordan Walsh,BOS,Boston Celtics,DET,2026-12-05,19.0,17.0,5.0,0.0,3.0,3.0,7.0,9.0,0.0,2.0,0.0,1.0,2.0
+401909452,Sam Hauser,BOS,Boston Celtics,DET,2026-12-05,15.0,2.0,2.0,0.0,0.0,2.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0
+401909452,Luka Garza,BOS,Boston Celtics,DET,2026-12-05,4.0,2.0,0.0,0.0,0.0,2.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0
+401909452,Mitchell Robinson,BOS,Boston Celtics,DET,2026-12-05,22.0,4.0,5.0,0.0,0.0,0.0,2.0,2.0,3.0,1.0,1.0,0.0,0.0
+401909452,Payton Pritchard,BOS,Boston Celtics,DET,2026-12-05,33.0,23.0,1.0,5.0,1.0,6.0,11.0,18.0,0.0,0.0,2.0,1.0,0.0
+401909452,Ron Harper Jr.,BOS,Boston Celtics,DET,2026-12-05,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401909452,Baylor Scheierman,BOS,Boston Celtics,DET,2026-12-05,16.0,4.0,5.0,3.0,0.0,2.0,0.0,3.0,4.0,2.0,1.0,0.0,0.0
+401909452,Hugo Gonzalez,BOS,Boston Celtics,DET,2026-12-05,7.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0
+401909452,Duncan Robinson,DET,Detroit Pistons,BOS,2026-12-05,30.0,10.0,1.0,3.0,1.0,5.0,4.0,9.0,1.0,0.0,1.0,2.0,0.0
+401909452,John Collins,DET,Detroit Pistons,BOS,2026-12-05,28.0,14.0,3.0,0.0,2.0,7.0,5.0,13.0,4.0,0.0,1.0,0.0,1.0
+401909452,Isaiah Joe,DET,Detroit Pistons,BOS,2026-12-05,32.0,21.0,1.0,0.0,5.0,9.0,8.0,16.0,0.0,0.0,1.0,3.0,0.0
+401909452,Ausar Thompson,DET,Detroit Pistons,BOS,2026-12-05,35.0,18.0,13.0,10.0,0.0,0.0,7.0,13.0,5.0,4.0,2.0,1.0,2.0
+401909452,Daniss Jenkins,DET,Detroit Pistons,BOS,2026-12-05,37.0,22.0,2.0,3.0,4.0,7.0,8.0,12.0,2.0,0.0,1.0,2.0,1.0
+401909452,Paul Reed,DET,Detroit Pistons,BOS,2026-12-05,12.0,2.0,1.0,2.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,1.0,0.0
+401909452,Tolu Smith,DET,Detroit Pistons,BOS,2026-12-05,4.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,1.0,0.0,0.0
+401909452,Ronald Holland II,DET,Detroit Pistons,BOS,2026-12-05,14.0,6.0,3.0,1.0,0.0,0.0,3.0,4.0,0.0,3.0,0.0,0.0,0.0
+401909452,Javonte Green,DET,Detroit Pistons,BOS,2026-12-05,3.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+401909452,Kevin Huerter,DET,Detroit Pistons,BOS,2026-12-05,31.0,9.0,4.0,3.0,1.0,2.0,4.0,10.0,0.0,0.0,0.0,1.0,0.0
+401909452,Elijah Harkless,DET,Detroit Pistons,BOS,2026-12-05,13.0,0.0,1.0,2.0,0.0,2.0,0.0,5.0,0.0,1.0,2.0,2.0,1.0
+401909452,Chaz Lanier,DET,Detroit Pistons,BOS,2026-12-05,2.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+401909453,Kris Murray,MEM,Memphis Grizzlies,POR,2026-12-05,27.0,9.0,7.0,4.0,1.0,5.0,4.0,9.0,0.0,3.0,1.0,1.0,1.0
+401909453,Cedric Coward,MEM,Memphis Grizzlies,POR,2026-12-05,28.0,9.0,8.0,2.0,1.0,2.0,4.0,9.0,0.0,1.0,4.0,1.0,0.0
+401909453,Jaylen Wells,MEM,Memphis Grizzlies,POR,2026-12-05,26.0,9.0,6.0,1.0,2.0,3.0,3.0,5.0,2.0,2.0,0.0,0.0,0.0
+401909453,Zach Edey,MEM,Memphis Grizzlies,POR,2026-12-05,22.0,9.0,7.0,1.0,0.0,0.0,3.0,8.0,4.0,2.0,0.0,0.0,0.0
+401909453,Ty Jerome,MEM,Memphis Grizzlies,POR,2026-12-05,27.0,15.0,3.0,3.0,1.0,5.0,7.0,17.0,0.0,0.0,0.0,0.0,0.0
+401909453,Olivier-Maxence Prosper,MEM,Memphis Grizzlies,POR,2026-12-05,6.0,0.0,2.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0
+401909453,Taylor Hendricks,MEM,Memphis Grizzlies,POR,2026-12-05,18.0,8.0,5.0,0.0,1.0,2.0,2.0,4.0,3.0,0.0,1.0,2.0,0.0
+401909453,Isaiah Stewart,MEM,Memphis Grizzlies,POR,2026-12-05,21.0,13.0,7.0,2.0,0.0,3.0,5.0,12.0,4.0,2.0,0.0,0.0,3.0
+401909453,Quinten Post,MEM,Memphis Grizzlies,POR,2026-12-05,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401909453,Lawson Lovering,MEM,Memphis Grizzlies,POR,2026-12-05,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401909453,Cam Spencer,MEM,Memphis Grizzlies,POR,2026-12-05,32.0,24.0,5.0,7.0,5.0,8.0,8.0,16.0,3.0,1.0,2.0,0.0,0.0
+401909453,Jahmai Mashack,MEM,Memphis Grizzlies,POR,2026-12-05,23.0,0.0,4.0,0.0,0.0,1.0,0.0,2.0,0.0,0.0,0.0,1.0,1.0
+401909453,Javon Small,MEM,Memphis Grizzlies,POR,2026-12-05,8.0,6.0,3.0,1.0,0.0,0.0,3.0,3.0,0.0,0.0,0.0,0.0,0.0
+401909453,Toumani Camara,POR,Portland Trail Blazers,MEM,2026-12-05,37.0,5.0,6.0,3.0,1.0,6.0,2.0,10.0,2.0,3.0,2.0,0.0,0.0
+401909453,Deni Avdija,POR,Portland Trail Blazers,MEM,2026-12-05,39.0,23.0,9.0,5.0,4.0,7.0,9.0,20.0,6.0,2.0,2.0,1.0,0.0
+401909453,Donovan Clingan,POR,Portland Trail Blazers,MEM,2026-12-05,28.0,12.0,6.0,2.0,2.0,4.0,5.0,8.0,0.0,3.0,0.0,1.0,1.0
+401909453,Ja Morant,POR,Portland Trail Blazers,MEM,2026-12-05,33.0,26.0,3.0,1.0,4.0,8.0,10.0,21.0,3.0,0.0,0.0,1.0,0.0
+401909453,Sidy Cissoko,POR,Portland Trail Blazers,MEM,2026-12-05,21.0,2.0,4.0,3.0,0.0,5.0,1.0,8.0,0.0,2.0,2.0,0.0,0.0
+401909453,John Tonje,POR,Portland Trail Blazers,MEM,2026-12-05,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401909453,Robert Williams III,POR,Portland Trail Blazers,MEM,2026-12-05,17.0,0.0,10.0,1.0,0.0,1.0,0.0,5.0,0.0,3.0,0.0,0.0,1.0
+401909453,Micah Potter,POR,Portland Trail Blazers,MEM,2026-12-05,10.0,0.0,2.0,1.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,1.0,0.0
+401909453,Branden Carlson,POR,Portland Trail Blazers,MEM,2026-12-05,2.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+401909453,Scoot Henderson,POR,Portland Trail Blazers,MEM,2026-12-05,34.0,15.0,3.0,3.0,3.0,7.0,5.0,12.0,3.0,0.0,3.0,0.0,0.0
+401909453,Jayson Kent,POR,Portland Trail Blazers,MEM,2026-12-05,7.0,0.0,0.0,0.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
+401909453,Chris Youngblood,POR,Portland Trail Blazers,MEM,2026-12-05,8.0,5.0,0.0,0.0,1.0,3.0,2.0,4.0,0.0,0.0,0.0,0.0,0.0
