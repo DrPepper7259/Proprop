@@ -9202,10 +9202,10 @@ GAME_ID,PLAYER_NAME,TEAM_ABBREVIATION,TEAM_NAME,OPP,GAME_DATE,MIN,PTS,REB,AST,FG
 401910153,Precious Achiuwa,SAC,Sacramento Kings,MIA,2026-12-20,34.0,8.0,5.0,1.0,0.0,0.0,3.0,10.0,2.0,2.0,0.0,0.0,0.0
 401910153,Zach LaVine,SAC,Sacramento Kings,MIA,2026-12-20,34.0,19.0,4.0,3.0,3.0,7.0,7.0,16.0,3.0,0.0,2.0,2.0,2.0
 401910153,Darius Acuff Jr.,SAC,Sacramento Kings,MIA,2026-12-20,33.0,25.0,3.0,12.0,2.0,6.0,10.0,22.0,4.0,0.0,2.0,1.0,0.0
-401910153,Leaky Black,SAC,Sacramento Kings,MIA,2026-12-20,12.0,0.0,3.0,0.0,0.0,1.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
+401910153,Leaky Black,SAC,Sacramento Kings,MIA,2026-12-20,12.0,0.0,4.0,0.0,0.0,1.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
 401910153,Dylan Cardwell,SAC,Sacramento Kings,MIA,2026-12-20,5.0,0.0,4.0,0.0,0.0,0.0,0.0,2.0,0.0,1.0,0.0,0.0,0.0
 401910153,Maxime Raynaud,SAC,Sacramento Kings,MIA,2026-12-20,12.0,4.0,4.0,1.0,0.0,0.0,2.0,4.0,0.0,2.0,1.0,0.0,0.0
-401910153,Gabe Vincent,SAC,Sacramento Kings,MIA,2026-12-20,13.0,5.0,2.0,1.0,1.0,4.0,2.0,6.0,0.0,1.0,0.0,0.0,0.0
+401910153,Gabe Vincent,SAC,Sacramento Kings,MIA,2026-12-20,13.0,5.0,1.0,1.0,1.0,4.0,2.0,6.0,0.0,1.0,0.0,0.0,0.0
 401910153,Malik Monk,SAC,Sacramento Kings,MIA,2026-12-20,10.0,6.0,0.0,0.0,2.0,3.0,2.0,3.0,0.0,0.0,1.0,1.0,0.0
 401910153,Daeqwon Plowden,SAC,Sacramento Kings,MIA,2026-12-20,2.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0
 401910153,Emanuel Sharp,SAC,Sacramento Kings,MIA,2026-12-20,13.0,2.0,2.0,2.0,0.0,2.0,1.0,5.0,0.0,0.0,0.0,1.0,1.0
@@ -9538,3 +9538,64 @@ GAME_ID,PLAYER_NAME,TEAM_ABBREVIATION,TEAM_NAME,OPP,GAME_DATE,MIN,PTS,REB,AST,FG
 401910168,Jalen Pickett,LAC,LA Clippers,DEN,2026-12-21,23.0,5.0,0.0,5.0,1.0,4.0,2.0,8.0,0.0,0.0,2.0,0.0,0.0
 401910168,Cam Christie,LAC,LA Clippers,DEN,2026-12-21,9.0,11.0,3.0,1.0,3.0,4.0,4.0,6.0,0.0,0.0,0.0,0.0,0.0
 401910168,Gradey Dick,LAC,LA Clippers,DEN,2026-12-21,19.0,2.0,11.0,3.0,0.0,2.0,0.0,4.0,4.0,4.0,1.0,0.0,0.0
+401910169,RJ Barrett,TOR,Toronto Raptors,WSH,2026-12-22,33.0,9.0,5.0,3.0,1.0,3.0,4.0,16.0,0.0,3.0,4.0,1.0,0.0
+401910169,Collin Murray-Boyles,TOR,Toronto Raptors,WSH,2026-12-22,35.0,22.0,11.0,4.0,1.0,1.0,10.0,19.0,2.0,5.0,0.0,4.0,2.0
+401910169,Allen Graves,TOR,Toronto Raptors,WSH,2026-12-22,24.0,2.0,4.0,0.0,0.0,3.0,1.0,7.0,0.0,3.0,0.0,0.0,0.0
+401910169,Immanuel Quickley,TOR,Toronto Raptors,WSH,2026-12-22,35.0,40.0,3.0,6.0,4.0,11.0,10.0,26.0,16.0,0.0,1.0,2.0,0.0
+401910169,Jamal Shead,TOR,Toronto Raptors,WSH,2026-12-22,33.0,8.0,5.0,4.0,0.0,3.0,2.0,5.0,4.0,1.0,4.0,1.0,1.0
+401910169,Jamison Battle,TOR,Toronto Raptors,WSH,2026-12-22,24.0,11.0,3.0,0.0,3.0,7.0,4.0,9.0,0.0,1.0,0.0,1.0,0.0
+401910169,Nate Bittle,TOR,Toronto Raptors,WSH,2026-12-22,4.0,2.0,3.0,0.0,0.0,1.0,1.0,2.0,0.0,1.0,0.0,0.0,1.0
+401910169,Malachi Smith,TOR,Toronto Raptors,WSH,2026-12-22,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401910169,Ja'Kobe Walter,TOR,Toronto Raptors,WSH,2026-12-22,31.0,5.0,5.0,2.0,1.0,2.0,1.0,6.0,2.0,1.0,0.0,0.0,0.0
+401910169,Alijah Martin,TOR,Toronto Raptors,WSH,2026-12-22,16.0,3.0,4.0,0.0,1.0,2.0,1.0,2.0,0.0,0.0,1.0,1.0,0.0
+401910169,Anthony Davis,WSH,Washington Wizards,TOR,2026-12-22,33.0,15.0,16.0,1.0,1.0,1.0,6.0,8.0,2.0,2.0,1.0,0.0,3.0
+401910169,AJ Dybantsa,WSH,Washington Wizards,TOR,2026-12-22,35.0,23.0,6.0,5.0,1.0,4.0,9.0,15.0,6.0,1.0,3.0,1.0,1.0
+401910169,Kyshawn George,WSH,Washington Wizards,TOR,2026-12-22,37.0,23.0,5.0,3.0,2.0,6.0,8.0,16.0,5.0,1.0,5.0,1.0,1.0
+401910169,Alex Sarr,WSH,Washington Wizards,TOR,2026-12-22,27.0,12.0,5.0,1.0,2.0,2.0,5.0,9.0,2.0,0.0,1.0,0.0,2.0
+401910169,Trae Young,WSH,Washington Wizards,TOR,2026-12-22,34.0,12.0,4.0,11.0,1.0,5.0,4.0,9.0,5.0,1.0,3.0,1.0,0.0
+401910169,Khris Middleton,WSH,Washington Wizards,TOR,2026-12-22,6.0,0.0,1.0,0.0,0.0,1.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
+401910169,Bub Carrington,WSH,Washington Wizards,TOR,2026-12-22,4.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+401910169,Bilal Coulibaly,WSH,Washington Wizards,TOR,2026-12-22,26.0,8.0,2.0,0.0,1.0,2.0,2.0,5.0,4.0,1.0,1.0,0.0,0.0
+401910169,Will Riley,WSH,Washington Wizards,TOR,2026-12-22,26.0,13.0,4.0,2.0,1.0,2.0,6.0,8.0,0.0,1.0,2.0,0.0,1.0
+401910169,Tre Johnson,WSH,Washington Wizards,TOR,2026-12-22,13.0,3.0,2.0,0.0,1.0,2.0,1.0,4.0,0.0,0.0,2.0,0.0,0.0
+401910170,Duncan Robinson,DET,Detroit Pistons,OKC,2026-12-22,33.0,22.0,5.0,2.0,5.0,8.0,8.0,11.0,2.0,1.0,3.0,1.0,0.0
+401910170,John Collins,DET,Detroit Pistons,OKC,2026-12-22,31.0,17.0,5.0,0.0,3.0,6.0,6.0,10.0,2.0,2.0,5.0,0.0,2.0
+401910170,Isaiah Joe,DET,Detroit Pistons,OKC,2026-12-22,30.0,14.0,0.0,8.0,4.0,7.0,5.0,9.0,0.0,0.0,0.0,0.0,0.0
+401910170,Ausar Thompson,DET,Detroit Pistons,OKC,2026-12-22,31.0,12.0,5.0,13.0,0.0,0.0,4.0,7.0,4.0,1.0,1.0,2.0,1.0
+401910170,Daniss Jenkins,DET,Detroit Pistons,OKC,2026-12-22,36.0,21.0,5.0,6.0,5.0,9.0,8.0,14.0,0.0,3.0,1.0,0.0,0.0
+401910170,Paul Reed,DET,Detroit Pistons,OKC,2026-12-22,21.0,12.0,8.0,2.0,0.0,1.0,5.0,11.0,2.0,4.0,1.0,2.0,1.0
+401910170,Ronald Holland II,DET,Detroit Pistons,OKC,2026-12-22,12.0,9.0,2.0,1.0,1.0,3.0,2.0,5.0,4.0,0.0,0.0,1.0,1.0
+401910170,Javonte Green,DET,Detroit Pistons,OKC,2026-12-22,9.0,6.0,0.0,1.0,2.0,5.0,2.0,5.0,0.0,0.0,0.0,0.0,0.0
+401910170,Kevin Huerter,DET,Detroit Pistons,OKC,2026-12-22,25.0,8.0,3.0,2.0,0.0,2.0,4.0,8.0,0.0,2.0,1.0,1.0,0.0
+401910170,Ebuka Okorie,DET,Detroit Pistons,OKC,2026-12-22,12.0,6.0,0.0,1.0,0.0,1.0,2.0,5.0,2.0,0.0,1.0,0.0,1.0
+401910170,Isaiah Hartenstein,OKC,Oklahoma City Thunder,DET,2026-12-22,34.0,19.0,12.0,2.0,2.0,2.0,8.0,10.0,4.0,5.0,4.0,0.0,0.0
+401910170,Kenrich Williams,OKC,Oklahoma City Thunder,DET,2026-12-22,26.0,14.0,2.0,0.0,2.0,2.0,6.0,6.0,0.0,1.0,0.0,0.0,0.0
+401910170,Shai Gilgeous-Alexander,OKC,Oklahoma City Thunder,DET,2026-12-22,36.0,31.0,2.0,4.0,1.0,3.0,10.0,27.0,10.0,1.0,3.0,3.0,2.0
+401910170,Jared McCain,OKC,Oklahoma City Thunder,DET,2026-12-22,31.0,15.0,4.0,2.0,2.0,8.0,3.0,11.0,7.0,1.0,2.0,0.0,0.0
+401910170,Bennett Stirtz,OKC,Oklahoma City Thunder,DET,2026-12-22,25.0,5.0,2.0,3.0,1.0,1.0,2.0,4.0,0.0,0.0,1.0,0.0,1.0
+401910170,Brooks Barnhizer,OKC,Oklahoma City Thunder,DET,2026-12-22,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401910170,Aday Mara,OKC,Oklahoma City Thunder,DET,2026-12-22,30.0,16.0,7.0,6.0,0.0,0.0,8.0,9.0,0.0,2.0,6.0,1.0,2.0
+401910170,Nique Clifford,OKC,Oklahoma City Thunder,DET,2026-12-22,20.0,12.0,1.0,2.0,2.0,2.0,5.0,5.0,0.0,1.0,1.0,0.0,0.0
+401910170,Josh Dix,OKC,Oklahoma City Thunder,DET,2026-12-22,16.0,0.0,5.0,2.0,0.0,2.0,0.0,2.0,0.0,2.0,1.0,1.0,0.0
+401910170,Nikola Topic,OKC,Oklahoma City Thunder,DET,2026-12-22,17.0,5.0,2.0,3.0,1.0,2.0,2.0,6.0,0.0,1.0,1.0,1.0,0.0
+401910171,Caleb Martin,DAL,Dallas Mavericks,GS,2026-12-22,26.0,16.0,1.0,4.0,4.0,8.0,6.0,14.0,0.0,0.0,2.0,1.0,1.0
+401910171,Daniel Gafford,DAL,Dallas Mavericks,GS,2026-12-22,33.0,13.0,13.0,6.0,1.0,1.0,5.0,6.0,3.0,3.0,3.0,1.0,1.0
+401910171,Morez Johnson Jr.,DAL,Dallas Mavericks,GS,2026-12-22,31.0,16.0,13.0,2.0,0.0,0.0,7.0,10.0,4.0,5.0,0.0,0.0,1.0
+401910171,Cooper Flagg,DAL,Dallas Mavericks,GS,2026-12-22,37.0,29.0,8.0,7.0,3.0,7.0,9.0,17.0,9.0,3.0,4.0,1.0,2.0
+401910171,Zaccharie Risacher,DAL,Dallas Mavericks,GS,2026-12-22,29.0,20.0,2.0,2.0,2.0,5.0,8.0,14.0,2.0,1.0,0.0,1.0,3.0
+401910171,Naji Marshall,DAL,Dallas Mavericks,GS,2026-12-22,12.0,3.0,0.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,2.0,1.0,0.0
+401910171,Santi Aldama,DAL,Dallas Mavericks,GS,2026-12-22,19.0,6.0,3.0,3.0,0.0,4.0,2.0,6.0,4.0,1.0,0.0,1.0,1.0
+401910171,Moussa Cisse,DAL,Dallas Mavericks,GS,2026-12-22,5.0,0.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,0.0,1.0
+401910171,Max Christie,DAL,Dallas Mavericks,GS,2026-12-22,30.0,22.0,2.0,3.0,6.0,11.0,8.0,14.0,0.0,1.0,1.0,0.0,0.0
+401910171,Walter Clayton Jr.,DAL,Dallas Mavericks,GS,2026-12-22,17.0,3.0,1.0,5.0,1.0,4.0,1.0,5.0,0.0,1.0,2.0,0.0,0.0
+401910171,Malevy Leons,GS,Golden State Warriors,DAL,2026-12-22,14.0,2.0,3.0,0.0,0.0,0.0,1.0,1.0,0.0,2.0,0.0,0.0,2.0
+401910171,Gui Santos,GS,Golden State Warriors,DAL,2026-12-22,27.0,18.0,3.0,3.0,4.0,6.0,6.0,11.0,2.0,2.0,2.0,1.0,0.0
+401910171,Yaxel Lendeborg,GS,Golden State Warriors,DAL,2026-12-22,33.0,13.0,4.0,6.0,1.0,3.0,6.0,19.0,0.0,1.0,0.0,1.0,1.0
+401910171,Charles Bassey,GS,Golden State Warriors,DAL,2026-12-22,30.0,13.0,13.0,2.0,0.0,0.0,5.0,9.0,4.0,5.0,1.0,0.0,1.0
+401910171,Brandin Podziemski,GS,Golden State Warriors,DAL,2026-12-22,33.0,29.0,4.0,11.0,7.0,9.0,9.0,14.0,5.0,0.0,0.0,1.0,0.0
+401910171,Georges Niang,GS,Golden State Warriors,DAL,2026-12-22,15.0,11.0,2.0,3.0,1.0,7.0,5.0,12.0,0.0,2.0,3.0,1.0,0.0
+401910171,Graham Ike,GS,Golden State Warriors,DAL,2026-12-22,18.0,4.0,2.0,4.0,0.0,0.0,2.0,3.0,0.0,1.0,0.0,2.0,0.0
+401910171,Gary Payton II,GS,Golden State Warriors,DAL,2026-12-22,13.0,4.0,3.0,1.0,0.0,4.0,2.0,8.0,0.0,2.0,0.0,2.0,0.0
+401910171,Brandon Williams,GS,Golden State Warriors,DAL,2026-12-22,16.0,4.0,1.0,3.0,0.0,4.0,2.0,9.0,0.0,0.0,2.0,3.0,0.0
+401910171,LJ Cryer,GS,Golden State Warriors,DAL,2026-12-22,15.0,5.0,2.0,1.0,1.0,3.0,2.0,5.0,0.0,1.0,1.0,0.0,0.0
+401910171,Will Richard,GS,Golden State Warriors,DAL,2026-12-22,25.0,15.0,2.0,1.0,1.0,3.0,5.0,9.0,5.0,2.0,1.0,1.0,0.0
